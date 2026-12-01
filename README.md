@@ -6,5 +6,22 @@ Data: **28/11/2026 (sábado)**
 Organizadores:
 - **Tiago Moreira Vieira (Grafana Labs)**
 - **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
+- **Michelle Cavalaro (FIAP)**
 
 Número de participantes: **25 pessoas**
+
+Deixo aqui meus agradecimentos à **Grafana Labs (Faith Westdorp, Tiago Moreira Vieira, Ewa Magiera)** e à **FIAP (Michelle Cavalaro, Douglas Lima da Silva Martins, Andréa Paiva, Thiago Adriano)** por todo o apoio para que o evento acontecesse.
+
+---
+
+PALESTRAS
+
+---
+
+Acesse este [**link**](/img/) para visualizar todas as fotos das apresentações.
+
+Este evento foi uma parceria entre a comunidade [**Grafana & Friends São Paulo**](https://www.meetup.com/pt-br/grafana-and-friends-sao-paulo/) e a [**FIAP Pós Tech**](https://postech.fiap.com.br/).
+
+Formulário utilizado para inscrições: [**Meetup**](https://www.meetup.com/pt-br/grafana-and-friends-sao-paulo/events/314558984/)
+
+Local: **FIAP - Avenida Paulista, 1106 - 4o andar - Bela Vista - São Paulo/SP**
