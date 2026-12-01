@@ -16,9 +16,15 @@ Deixo aqui meus agradecimentos à **Grafana Labs (Faith Westdorp, Tiago Moreira 
 
 PALESTRAS
 
-* Troubleshooting Inteligente com Grafana e MCP - Douglas Lima da Silva Martins (FIAP)
+*  - 
 * Observabilidade na era da IA: como implementar, benefícios e desafios! - Renato Groffe / Milton Camara | Danrlei Souza / Ezequiel de Souza Barros
 * Do Dashboard ao Agente: AI em Observabilidade, na prática e com os pés no chão! - Tiago Moreira Viera (LATAM Team Lead/Senior Solutions Engineer - Grafana Labs)
+
+_# Troubleshooting Inteligente com Grafana e MCP_
+
+Palestrante: **Douglas Lima da Silva Martins (FIAP)**
+
+Tecnologias e tópicos abordados: **Grafana, MCP, Agents, Prometheus, Grafana MCP Server, OpenTelemetry, Tempo, Loki, Grafana MCP Server, Kubernetes, Docker, Docker Compose, Containers, DevOps, Observabilidade, Monitoramento, Inteligência Artificial, LLMs...**
 
 ---
 
