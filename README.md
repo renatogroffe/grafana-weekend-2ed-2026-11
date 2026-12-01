@@ -24,8 +24,8 @@ Este evento foi uma parceria entre a comunidade [**Grafana & Friends São Paulo*
 
 Formulário utilizado para inscrições: [**Meetup**](https://www.meetup.com/pt-br/grafana-and-friends-sao-paulo/events/317174867/)
 
+Local: **FIAP - Avenida Paulista, 1106 - 4o andar - Bela Vista - São Paulo/SP**
+
 ---
 
 FOTOS
-
-Local: **FIAP - Avenida Paulista, 1106 - 4o andar - Bela Vista - São Paulo/SP**
