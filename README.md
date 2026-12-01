@@ -22,6 +22,10 @@ Acesse este [**link**](/img/) para visualizar todas as fotos das apresentações
 
 Este evento foi uma parceria entre a comunidade [**Grafana & Friends São Paulo**](https://www.meetup.com/pt-br/grafana-and-friends-sao-paulo/) e a [**FIAP Pós Tech**](https://postech.fiap.com.br/).
 
-Formulário utilizado para inscrições: [**Meetup**](https://www.meetup.com/pt-br/grafana-and-friends-sao-paulo/events/314558984/)
+Formulário utilizado para inscrições: [**Meetup**](https://www.meetup.com/pt-br/grafana-and-friends-sao-paulo/events/317174867/)
+
+---
+
+FOTOS
 
 Local: **FIAP - Avenida Paulista, 1106 - 4o andar - Bela Vista - São Paulo/SP**
