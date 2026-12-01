@@ -16,9 +16,18 @@ Deixo aqui meus agradecimentos à **Grafana Labs (Faith Westdorp, Tiago Moreira 
 
 PALESTRAS
 
-*  - 
-* Observabilidade na era da IA: como implementar, benefícios e desafios! - Renato Groffe / Milton Camara | Danrlei Souza / Ezequiel de Souza Barros
 * Do Dashboard ao Agente: AI em Observabilidade, na prática e com os pés no chão! - Tiago Moreira Viera (LATAM Team Lead/Senior Solutions Engineer - Grafana Labs)
+
+
+_# Observabilidade na era da IA: como implementar, benefícios e desafios!_
+
+Participantes:
+- Danrlei Souza (Grafana Champion)
+- Ezequiel de Souza Barros (DevOps Engineer)
+- Milton Camara (Microsoft MVP)
+- Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador MTAC)
+
+Tecnologias e tópicos abordados: **Grafana, Grafana Assistant, OpenTelemetry, Prometheus, Tempo, Loki, Microsoft Azure, Kubernetes, Docker, Containers, DevOps, Observabilidade, Monitoramento, Inteligência Artificial, LLMs, MCP, Agents, Segurança, Cybersegurança...**
 
 _# Troubleshooting Inteligente com Grafana e MCP_
 
