@@ -16,7 +16,9 @@ Deixo aqui meus agradecimentos à **Grafana Labs (Faith Westdorp, Tiago Moreira 
 
 PALESTRAS
 
-* Do Dashboard ao Agente: AI em Observabilidade, na prática e com os pés no chão! - Tiago Moreira Viera (LATAM Team Lead/Senior Solutions Engineer - Grafana Labs)
+_# Do Dashboard ao Agente: AI em Observabilidade, na prática e com os pés no chão!_
+
+Palestrante: **Tiago Moreira Viera (LATAM Team Lead/Senior Solutions Engineer - Grafana Labs)**
 
 
 _# Observabilidade na era da IA: como implementar, benefícios e desafios!_
