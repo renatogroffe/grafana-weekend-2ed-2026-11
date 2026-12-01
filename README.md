@@ -14,12 +14,11 @@ Deixo aqui meus agradecimentos à **Grafana Labs (Faith Westdorp, Tiago Moreira 
 
 ---
 
-PALESTRAS
-
 _# Do Dashboard ao Agente: AI em Observabilidade, na prática e com os pés no chão!_
 
 Palestrante: **Tiago Moreira Viera (LATAM Team Lead/Senior Solutions Engineer - Grafana Labs)**
 
+Tecnologias e tópicos abordados: **Grafana, Grafana Assistant, OpenTelemetry, Prometheus, Tempo, Loki, Kubernetes, Containers, DevOps, Observabilidade, Monitoramento, Inteligência Artificial, LLMs, MCP, Agents, Segurança, Cybersegurança...**
 
 _# Observabilidade na era da IA: como implementar, benefícios e desafios!_
 
