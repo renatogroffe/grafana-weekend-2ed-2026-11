@@ -7,6 +7,8 @@ Organizadores:
 - **Tiago Moreira Vieira (Grafana Labs)**
 - **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
 - **Michelle Cavalaro (FIAP)**
+- **Danrlei Souza (Grafana Champion)**
+- **Milton Camara (Microsoft MVP, Grafana Champion)**
 
 Número de participantes: **25 pessoas**
 
@@ -23,10 +25,10 @@ Tecnologias e tópicos abordados: **Grafana, Grafana Assistant, OpenTelemetry, P
 _# Observabilidade na era da IA: como implementar, benefícios e desafios!_
 
 Participantes:
-- Danrlei Souza (Grafana Champion)
-- Ezequiel de Souza Barros (DevOps Engineer)
-- Milton Camara (Microsoft MVP)
-- Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador MTAC)
+- **Danrlei Souza (Grafana Champion)**
+- **Ezequiel de Souza Barros (DevOps Engineer)**
+- **Milton Camara (Microsoft MVP, Grafana Champion)**
+- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador MTAC)**
 
 Tecnologias e tópicos abordados: **Grafana, Grafana Assistant, OpenTelemetry, Prometheus, Tempo, Loki, Microsoft Azure, Kubernetes, Docker, Containers, DevOps, Observabilidade, Monitoramento, Inteligência Artificial, LLMs, MCP, Agents, Segurança, Cybersegurança...**
 
