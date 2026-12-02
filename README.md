@@ -64,13 +64,11 @@ FOTOS
 
 ![Painel 3](img/painel-25.jpeg)
 
+![Douglas palestrando 1](img/douglas-08.jpeg)
 
-![Douglas palestrando 1](img/renato-03.jpeg)
+![Douglas palestrando 2](img/douglas-14.jpeg)
 
-![Douglas palestrando 2](img/renato-07.jpeg)
-
-![Douglas palestrando 3](img/renato-16.jpeg)
-
+![Douglas palestrando 3](img/douglas-25.jpeg)
 
 ![Coffee-break 1](img/coffee-01.jpeg)
 
