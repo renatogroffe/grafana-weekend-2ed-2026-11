@@ -57,3 +57,21 @@ FOTOS
 ![Tiago palestrando 2](img/tiago-06.jpeg)
 
 ![Tiago palestrando 3](img/tiago-15.jpeg)
+
+![Painel 1](img/painel-16.jpeg)
+
+![Painel 2](img/painel-19.jpeg)
+
+![Painel 3](img/painel-25.jpeg)
+
+
+![Douglas palestrando 1](img/renato-03.jpeg)
+
+![Douglas palestrando 2](img/renato-07.jpeg)
+
+![Douglas palestrando 3](img/renato-16.jpeg)
+
+
+![Coffee-break 1](img/coffee-01.jpeg)
+
+![Coffee-break 2](img/coffee-02.jpeg)
