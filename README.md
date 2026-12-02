@@ -49,3 +49,11 @@ Local: **FIAP - Avenida Paulista, 1106 - 4o andar - Bela Vista - São Paulo/SP**
 ---
 
 FOTOS
+
+![Banner do evento](img/grafana-weekend-2026-ed.png)
+
+![Tiago palestrando 1](img/tiago-03.jpeg)
+
+![Tiago palestrando 2](img/tiago-06.jpeg)
+
+![Tiago palestrando 3](img/tiago-15.jpeg)
